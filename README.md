@@ -1,4 +1,8 @@
-# Open Source @ Equinor
+# ids - Equinor Design System
+
+> [!IMPORTANT]  
+> **Update, August 2026:** This repository is no longer maintained, repo archived for later reference.
+
 
 ## Usage
 
@@ -17,15 +21,3 @@ Codespaces recommended to avoid potential dev environment conflicts.
 ### Linting
 
 
-
-
-## Radix
-
-- The master branch is deployed automatically to [the dev environment][dev]
-- [Dev][dev] is promoted to [prod][] in the [Radix console][].
-- **Prod:** https://opensource.app.radix.equinor.com/
-- **Dev:** https://web-opensource-dev.radix.equinor.com/
-
-[dev]: https://web-opensource-dev.radix.equinor.com/
-[prod]: https://web-opensource-prod.radix.equinor.com/
-[radix console]: https://console.radix.equinor.com/applications
