@@ -3,6 +3,7 @@
 > [!IMPORTANT]  
 > **Update, August 2026:** This repository is no longer maintained, repo archived for later reference.
 
+Example code for the Into Design Systems 2025 presentation
 
 ## Usage
 
